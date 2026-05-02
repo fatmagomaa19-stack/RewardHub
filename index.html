@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reward Hub - School Engagement System</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <i class="fas fa-school"></i>
+                    <span>Reward Hub</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#dashboard">Dashboard</a></li>
+                    <li><a href="#students">Students</a></li>
+                    <li><a href="#attendance">Attendance</a></li>
+                    <li><a href="#behavior">Behavior</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Welcome to Reward Hub</h1>
+                <p>An Integrated Attendance & Engagement System for Teachers, Students & Parents</p>
+                <button class="btn btn-primary">Get Started</button>
+            </div>
+            <div class="hero-image">
+                <div class="hero-shape">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2>Our Features</h2>
+            <p class="section-subtitle">Everything you need for school engagement</p>
+            
+            <div class="features-grid">
+                <!-- Attendance Card -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-clipboard-check"></i>
+                    </div>
+                    <h3>Attendance Tracking</h3>
+                    <p>Teachers can easily record and track student attendance with real-time updates for parents</p>
+                    <a href="#" class="learn-more">Learn More →</a>
+                </div>
+
+                <!-- Behavior Card -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-smile"></i>
+                    </div>
+                    <h3>Behavior Evaluation</h3>
+                    <p>Monitor and evaluate student behavior and participation during each class session</p>
+                    <a href="#" class="learn-more">Learn More →</a>
+                </div>
+
+                <!-- Rewards Card -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Reward Points</h3>
+                    <p>Students earn points for perfect attendance and positive behavior to unlock rewards</p>
+                    <a href="#" class="learn-more">Learn More →</a>
+                </div>
+
+                <!-- Virtual Tree Card -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-tree"></i>
+                    </div>
+                    <h3>Virtual Tree</h3>
+                    <p>Gamification system where students grow their virtual tree using earned reward points</p>
+                    <a href="#" class="learn-more">Learn More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboard Preview Section -->
+    <section class="dashboard-preview" id="dashboard">
+        <div class="container">
+            <h2>Student Dashboard</h2>
+            <p class="section-subtitle">View progress and earn rewards</p>
+            
+            <div class="preview-grid">
+                <!-- Points Card -->
+                <div class="preview-card">
+                    <div class="card-header">
+                        <h3>Your Reward Points</h3>
+                        <i class="fas fa-coins"></i>
+                    </div>
+                    <div class="points-display">
+                        <span class="points-number">850</span>
+                        <span class="points-label">Total Points</span>
+                    </div>
+                    <div class="points-breakdown">
+                        <div class="breakdown-item">
+                            <span>Attendance</span>
+                            <span>450 pts</span>
+                        </div>
+                        <div class="breakdown-item">
+                            <span>Behavior</span>
+                            <span>400 pts</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Virtual Tree Card -->
+                <div class="preview-card">
+                    <div class="card-header">
+                        <h3>Your Virtual Tree</h3>
+                        <i class="fas fa-tree"></i>
+                    </div>
+                    <div class="tree-display">
+                        <i class="fas fa-tree tree-icon"></i>
+                        <p class="tree-level">Level 4 - Growing Tree</p>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 65%;"></div>
+                    </div>
+                    <p class="progress-text">285/500 points to next level</p>
+                </div>
+
+                <!-- Recent Activity Card -->
+                <div class="preview-card">
+                    <div class="card-header">
+                        <h3>Recent Activity</h3>
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="activity-list">
+                        <div class="activity-item">
+                            <span class="activity-badge success">+50</span>
+                            <div class="activity-info">
+                                <p>Perfect Attendance</p>
+                                <small>Today</small>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <span class="activity-badge success">+30</span>
+                            <div class="activity-info">
+                                <p>Great Participation</p>
+                                <small>Yesterday</small>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <span class="activity-badge warning">-10</span>
+                            <div class="activity-info">
+                                <p>Late Arrival</p>
+                                <small>2 days ago</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Teacher Control Panel -->
+    <section class="teacher-panel">
+        <div class="container">
+            <h2>Teacher Control Panel</h2>
+            <p class="section-subtitle">Manage attendance and behavior with ease</p>
+            
+            <div class="control-grid">
+                <!-- Attendance Control -->
+                <div class="control-card">
+                    <div class="control-header">
+                        <i class="fas fa-clipboard-check"></i>
+                        <h3>Mark Attendance</h3>
+                    </div>
+                    <div class="attendance-list">
+                        <div class="student-item">
+                            <span class="student-name">Ahmed Hassan</span>
+                            <button class="btn-small btn-present">Present</button>
+                        </div>
+                        <div class="student-item">
+                            <span class="student-name">Fatima Ali</span>
+                            <button class="btn-small btn-present">Present</button>
+                        </div>
+                        <div class="student-item">
+                            <span class="student-name">Mohammed Samir</span>
+                            <button class="btn-small btn-absent">Absent</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Behavior Control -->
+                <div class="control-card">
+                    <div class="control-header">
+                        <i class="fas fa-star"></i>
+                        <h3>Award Behavior Points</h3>
+                    </div>
+                    <div class="behavior-controls">
+                        <div class="behavior-item">
+                            <span>Great Participation</span>
+                            <select class="behavior-select">
+                                <option>Select Points</option>
+                                <option>+10 Points</option>
+                                <option>+20 Points</option>
+                                <option>+30 Points</option>
+                            </select>
+                        </div>
+                        <div class="behavior-item">
+                            <span>Excellent Work</span>
+                            <select class="behavior-select">
+                                <option>Select Points</option>
+                                <option>+15 Points</option>
+                                <option>+25 Points</option>
+                                <option>+40 Points</option>
+                            </select>
+                        </div>
+                        <button class="btn btn-secondary">Submit Behavior Points</button>
+                    </div>
+                </div>
+
+                <!-- Statistics -->
+                <div class="control-card">
+                    <div class="control-header">
+                        <i class="fas fa-chart-bar"></i>
+                        <h3>Class Statistics</h3>
+                    </div>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <span class="stat-value">95%</span>
+                            <span class="stat-label">Attendance Rate</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value">28</span>
+                            <span class="stat-label">Total Students</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value">18</span>
+                            <span class="stat-label">Present Today</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Parent View Section -->
+    <section class="parent-view">
+        <div class="container">
+            <h2>Parent Portal</h2>
+            <p class="section-subtitle">Monitor your child's progress and performance</p>
+            
+            <div class="parent-grid">
+                <!-- Child Profile -->
+                <div class="parent-card">
+                    <div class="child-header">
+                        <div class="child-avatar">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div class="child-info">
+                            <h3>Zainab Hassan</h3>
+                            <p>Grade 5 - Section A</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Attendance Summary -->
+                <div class="parent-card">
+                    <div class="card-header">
+                        <h3>Attendance Summary</h3>
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <div class="summary-grid">
+                        <div class="summary-item">
+                            <span class="summary-value">19</span>
+                            <span class="summary-label">Present</span>
+                        </div>
+                        <div class="summary-item">
+                            <span class="summary-value">1</span>
+                            <span class="summary-label">Absent</span>
+                        </div>
+                        <div class="summary-item">
+                            <span class="summary-value">95%</span>
+                            <span class="summary-label">Rate</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Performance -->
+                <div class="parent-card">
+                    <div class="card-header">
+                        <h3>Performance & Behavior</h3>
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="performance-list">
+                        <div class="performance-item">
+                            <span>Participation</span>
+                            <div class="mini-progress">
+                                <div class="mini-fill" style="width: 85%;"></div>
+                            </div>
+                        </div>
+                        <div class="performance-item">
+                            <span>Behavior</span>
+                            <div class="mini-progress">
+                                <div class="mini-fill" style="width: 90%;"></div>
+                            </div>
+                        </div>
+                        <div class="performance-item">
+                            <span>Attendance</span>
+                            <div class="mini-progress">
+                                <div class="mini-fill" style="width: 95%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Reward Hub</h3>
+                    <p>Making education engaging and rewarding for everyone</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#dashboard">Dashboard</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <p>Email: info@rewardhub.edu</p>
+                    <p>Phone: +20 100 123 4567</p>
+                    <p>Address: Cairo, Egypt</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Reward Hub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
